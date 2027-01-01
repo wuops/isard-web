@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-02",
-  "generatedAt": "2026-12-02T03:20:08+00:00",
-  "count": 1612,
-  "contentHash": "ff99611e77",
-  "file": "races.ff99611e77.json",
+  "version": "2027-01-01",
+  "generatedAt": "2027-01-01T16:25:15+00:00",
+  "count": 1128,
+  "contentHash": "d01279fa26",
+  "file": "races.d01279fa26.json",
   "languages": [
     "ca",
     "es",
@@ -13,9 +13,9 @@
   "labelsFile": "labels.cd0db8845e.json",
   "sports": {
     "cycling": 2,
-    "hiking": 34,
-    "road_running": 845,
-    "trail_running": 731
+    "hiking": 23,
+    "road_running": 440,
+    "trail_running": 663
   },
   "territories": [
     "Andalucía",
@@ -39,8 +39,8 @@
     "Región de Murcia"
   ],
   "scope": {
-    "startDate": "2026-12-01",
-    "endDate": "2028-06-30",
+    "startDate": "2027-01-01",
+    "endDate": "2028-07-31",
     "countries": [
       "ES",
       "AD"
